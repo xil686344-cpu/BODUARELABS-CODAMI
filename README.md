@@ -1,42 +1,44 @@
+🇬🇧 **English** · 🇮🇹 [Italiano](README.it.md) · 🇪🇸 [Español](README.es.md) · 🇫🇷 [Français](README.fr.md) · 🇩🇪 [Deutsch](README.de.md)
+
 # AgenteLocale
 
-![AgenteLocale al lavoro nel terminale](docs/screenshot-cli.png)
+![AgenteLocale at work in the terminal](docs/screenshot-cli.png)
 
-Agente AI locale per macOS: gli scrivi l'obiettivo in italiano e lui esegue —
-legge e modifica file, lancia comandi di terminale e pubblica su GitHub via API.
-Tu decidi i permessi: quali repo può toccare, quali comandi può lanciare,
-e se deve chiedere conferma prima di ogni push. Solo stdlib Python 3.8,
-gira su **Catalina (10.15)** in poi. Firmato BoduareLabs.
+Local AI agent for macOS: you write it the goal in plain words and it executes —
+reads and edits files, runs terminal commands and publishes to GitHub via API.
+You decide the permissions: which repos it may touch, which commands it may run,
+and whether it must ask for confirmation before every push. Python 3.8 stdlib only,
+runs on **Catalina (10.15)** and later. Signed by BoduareLabs.
 
-Il ragionamento gira **prima di tutto in locale** (llama.cpp, Ollama o LM Studio
-sul tuo Mac, vedi `docs/CERVELLO-LOCALE.md`) oppure via API esterna
-(Anthropic o OpenAI-compatibile, con la tua chiave);
-le operazioni GitHub a un token fine-grained con i tuoi
-permessi. Niente telemetria: il lavoro resta sul tuo disco.
+Reasoning runs **local-first** (llama.cpp, Ollama or LM Studio
+on your Mac, see `docs/CERVELLO-LOCALE.md`) or via an external API
+(Anthropic or OpenAI-compatible, with your key);
+GitHub operations use a fine-grained token with your
+permissions. No telemetry: the work stays on your disk.
 
-## Avvio rapido
+## Quick start
 
 ```bash
 bash setup.sh
 export AGENTE_LLM_KEY="..." AGENTE_GITHUB_TOKEN="..."
-cp config-esempio.json config.json   # abilita le tue repo in repo_consentite
-python3 agente.py "leggi il README di owner/repo e dimmi cosa manca"
+cp config-esempio.json config.json   # enable your repos in repo_consentite
+python3 agente.py "read the README of owner/repo and tell me what's missing"
 ```
 
-Dettagli in `docs/COME-USARE.md`. Permessi in `docs/PERMESSI.md`.
+Details in `docs/COME-USARE.md` (currently in Italian). Permissions in `docs/PERMESSI.md`.
 
-## Struttura
+## Structure
 
 ```
-agente.py            CLI: obiettivo → loop → log in logs/
-core/loop.py        ciclo ReAct (pensa → attrezzo json → risultato → …)
-core/llm.py         Anthropic / OpenAI-compatibile via urllib, niente dipendenze
-core/tools.py       file confinati nel workspace, shell con allowlist, GitHub API
-core/config.py      config.json + env + portachiavi macOS (security)
-config-esempio.json  modello, repo_consentite, conferme, limiti
-docs/               uso, permessi, architettura, screenshot
+agente.py            CLI: goal → loop → logs in logs/
+core/loop.py        ReAct cycle (think → json tool → result → …)
+core/llm.py         Anthropic / OpenAI-compatible via urllib, no dependencies
+core/tools.py       files confined to the workspace, allowlisted shell, GitHub API
+core/config.py      config.json + env + macOS keychain (security)
+config-esempio.json  model, repo_consentite, confirmations, limits
+docs/               usage, permissions, architecture, screenshot
 ```
 
-## Licenza
+## License
 
-**MIT © 2026 BoduareLabs** — testo completo in [`LICENSE`](LICENSE).
+**MIT © 2026 BoduareLabs** — full text in [`LICENSE`](LICENSE).
