@@ -5,7 +5,7 @@ import os
 import subprocess
 
 DEFAULTS = {
-    "provider": "anthropic",          # anthropic | openai (o compatibile)
+    "provider": "locale",  # locale | ollama | lmstudio | openai | anthropic | custom
     "base_url": "https://api.openai.com/v1",
     "model": "claude-sonnet-4-20250514",  # aggiorna al modello corrente
     "max_tokens_risposta": 2000,
