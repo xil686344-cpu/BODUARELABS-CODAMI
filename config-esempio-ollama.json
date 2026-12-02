@@ -1,0 +1,14 @@
+{
+  "provider": "ollama",
+  "model": "qwen2.5-coder:7b",
+  "max_tokens_risposta": 1200,
+  "max_passi": 15,
+  "workspace": "./lavoro",
+  "repo_consentite": [],
+  "shell_consentita": true,
+  "comandi_consentiti": ["git ", "ls ", "cat ", "python3 ", "bash ", "swift ",
+                         "curl ", "gh ", "mkdir ", "cp ", "mv ", "echo "],
+  "conferma_push": true,
+  "conferma_shell": false,
+  "solo_leggi": false
+}
