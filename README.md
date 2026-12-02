@@ -2,13 +2,15 @@
 
 ![AgenteLocale al lavoro nel terminale](docs/screenshot-cli.png)
 
-Agente locale per macOS che fa quello che faccio io in chat: gli scrivi
-l'obiettivo in italiano, lui legge/scrive file, lancia comandi e **carica
-su GitHub via API** — con permessi configurabili. Solo stdlib Python 3.8,
+Agente AI locale per macOS: gli scrivi l'obiettivo in italiano e lui esegue —
+legge e modifica file, lancia comandi di terminale e pubblica su GitHub via API.
+Tu decidi i permessi: quali repo può toccare, quali comandi può lanciare,
+e se deve chiedere conferma prima di ogni push. Solo stdlib Python 3.8,
 gira su **Catalina (10.15)** in poi. Firmato BoduareLabs.
 
-Il "cervello" è un LLM via API (Anthropic o OpenAI-compatibile, tua chiave);
-le "mani" sono un token GitHub fine-grained (tuoi permessi). Niente telemetria.
+Il ragionamento è affidato a un LLM via API (Anthropic o OpenAI-compatibile,
+con la tua chiave); le operazioni GitHub a un token fine-grained con i tuoi
+permessi. Niente telemetria: il lavoro resta sul tuo disco.
 
 ## Avvio rapido
 
