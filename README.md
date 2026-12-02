@@ -9,7 +9,9 @@ e se deve chiedere conferma prima di ogni push. Solo stdlib Python 3.8,
 gira su **Catalina (10.15)** in poi. Firmato BoduareLabs.
 
 Il ragionamento è affidato a un LLM via API (Anthropic o OpenAI-compatibile,
-con la tua chiave); le operazioni GitHub a un token fine-grained con i tuoi
+con la tua chiave) **oppure al cervello locale 100% offline**
+(`docs/CERVELLO-LOCALE.md`: llama.cpp + Qwen2.5-Coder sul tuo Mac);
+le operazioni GitHub a un token fine-grained con i tuoi
 permessi. Niente telemetria: il lavoro resta sul tuo disco.
 
 ## Avvio rapido
