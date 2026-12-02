@@ -47,3 +47,15 @@ python3 agente.py "controlla che i sorgenti compilino" --solo-leggi
 
 Ogni corsa salva il trascritto in `logs/agente-DATA.log`.
 Il lavoro locale avviene in `lavoro/` (mai fuori: i percorsi sono confinati).
+
+## Cervello locale (offline)
+
+```bash
+bash scripts/download-modello.sh 7b
+bash scripts/avvia-cervello.sh 7b     # server su 127.0.0.1:8080
+cp config-esempio-locale.json config.json
+python3 agente.py "elenca i file del workspace" --si
+```
+
+Tutti i dettagli (modelli, limiti su Intel, ritorno al cloud) in
+`docs/CERVELLO-LOCALE.md`. Le skills erano già locali; così lo è anche il cervello.
