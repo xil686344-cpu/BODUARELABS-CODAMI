@@ -24,11 +24,16 @@ def chat(cfg, system, messages):
                   {"x-api-key": key, "anthropic-version": "2023-06-01"})
         return "".join(b.get("text", "") for b in j.get("content", [])
                        if b.get("type") == "text")
-    # openai o compatibile (es. server locali OpenAI-style, altri provider)
+    # openai, compatibili e "locale" (llama-server su 127.0.0.1:8080)
+    if provider == "locale":
+        base = "http://127.0.0.1:8080"
+        timeout, key = 600, "locale"  # lento su CPU: pazienza; key ignorata
+    else:
+        base, timeout = cfg["base_url"].rstrip("/"), 180
     msgs = [{"role": "system", "content": system}] + messages
-    j = _post(cfg["base_url"].rstrip("/") + "/chat/completions",
+    j = _post(base + "/chat/completions",
               {"model": cfg["model"], "messages": msgs,
                "max_tokens": cfg["max_tokens_risposta"], "temperature": 0.2},
-              {"Authorization": "Bearer " + key})
+              {"Authorization": "Bearer " + key}, timeout=timeout)
     ch = (j.get("choices") or [{}])[0].get("message", {})
     return ch.get("content", "")
