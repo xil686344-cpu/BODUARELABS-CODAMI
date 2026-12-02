@@ -1,0 +1,15 @@
+{
+  "provider": "anthropic",
+  "base_url": "https://api.openai.com/v1",
+  "model": "claude-sonnet-4-20250514",
+  "max_tokens_risposta": 2000,
+  "max_passi": 30,
+  "workspace": "./lavoro",
+  "repo_consentite": ["xil686344-cpu/DICTATOR"],
+  "shell_consentita": true,
+  "comandi_consentiti": ["git ", "ls ", "cat ", "python3 ", "bash ", "swift ",
+                         "curl ", "gh ", "mkdir ", "cp ", "mv ", "echo "],
+  "conferma_push": true,
+  "conferma_shell": false,
+  "solo_leggi": false
+}
