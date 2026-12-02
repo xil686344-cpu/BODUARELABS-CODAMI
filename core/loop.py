@@ -60,8 +60,21 @@ def run(cfg, obiettivo, logf=None):
         messages.append({"role": "assistant", "content": risposta})
         call = _estrai_json(risposta)
         if not call or "tool" not in call:
-            return "RISPOSTA FINALE:\n%s\n(passi=%d, ~token risposta=%d)" % (
-                risposta.strip(), passi, usati)
+            if "RISPOSTA FINALE" in risposta:
+                return "RISPOSTA FINALE:\n%s\n(passi=%d, ~token risposta=%d)" % (
+                    risposta.strip(), passi, usati)
+            # un solo tentativo di riformattazione (utile coi modelli locali piccoli)
+            messages.append({"role": "user", "content":
+                             "Formato non valido. Rispondi con UN solo blocco "
+                             "```json {\"tool\": \"nome\", \"args\": {...}} "
+                             "oppure con RISPOSTA FINALE: <resoconto>."})
+            risposta2 = llm.chat(cfg, system, messages)
+            usati += len(risposta2) // 4
+            messages.append({"role": "assistant", "content": risposta2})
+            call = _estrai_json(risposta2)
+            if not call or "tool" not in call:
+                return "RISPOSTA FINALE:\n%s\n(passi=%d, ~token risposta=%d)" % (
+                    risposta2.strip(), passi, usati)
         nome, args = call["tool"], call.get("args", {})
         if nome not in tools.TOOLS:
             esito = "ERRORE: attrezzo sconosciuto: %s" % nome
