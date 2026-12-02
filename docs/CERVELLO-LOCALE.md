@@ -1,9 +1,30 @@
 # Cervello locale (100% offline, tranne i push GitHub che scegli tu)
 
 Le "skills" (leggere/scrivere file, shell, GitHub) sono **già locali**.
-col provider `locale` anche il ragionamento gira sul tuo Mac via llama.cpp.
+col provider giusto anche il ragionamento gira sul tuo Mac.
 
-## Setup (una volta)
+## Gestori supportati (prima i locali, poi gli esterni)
+
+| `provider` in config | Cosa | Chiave | Note |
+|---|---|---|---|
+| `locale` | llama.cpp (`scripts/avvia-cervello.sh`) | no | **default**: funziona anche su Catalina |
+| `ollama` | Ollama su 11434 | no | comodo, ma l'app Ollama richiede **macOS 11+** |
+| `lmstudio` | LM Studio su 1234 (server locale) | no | carica un coder e abilita il server |
+| `custom` | qualsiasi endpoint OpenAI-compatibile (`base_url`) | dipende | es. altri server in rete locale |
+| `openai` | API OpenAI | sì (`AGENTE_LLM_KEY`) | esterno: vale PERMESSI.md |
+| `anthropic` | API Anthropic | sì (`AGENTE_LLM_KEY`) | esterno: vale PERMESSI.md |
+
+Su Catalina (10.15): usa `locale` con llama.cpp. Ollama/LM Studio solo da Big Sur in su.
+
+## Setup locale con Ollama (macOS 11+, più comodo)
+
+```bash
+bash scripts/prova-ollama.sh          # verifica + scarica qwen2.5-coder:7b
+cp config-esempio-ollama.json config.json
+python3 agente.py "elenca i file del workspace" --si
+```
+
+## Setup locale con llama.cpp (una volta)
 
 ```bash
 bash scripts/download-modello.sh 7b   # ~4.7 GB in ~/Library/Application Support/AgenteLocale/models/
