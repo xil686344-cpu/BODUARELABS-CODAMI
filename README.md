@@ -4,6 +4,8 @@
 
 ![AgenteLocale at work in the terminal](docs/screenshot-cli-en.png)
 
+![demo](docs/demo.gif)
+
 Local AI agent for macOS: you write it the goal in plain words and it executes —
 reads and edits files, runs terminal commands and publishes to GitHub via API.
 You decide the permissions: which repos it may touch, which commands it may run,
