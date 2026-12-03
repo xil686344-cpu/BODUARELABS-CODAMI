@@ -2,7 +2,7 @@
 
 # AgenteLocale
 
-![AgenteLocale trabajando en la terminal](docs/screenshot-cli.png)
+![AgenteLocale trabajando en la terminal](docs/screenshot-cli-es.png)
 
 Agente IA local para macOS: le escribes el objetivo en palabras normales y él ejecuta —
 lee y edita archivos, lanza comandos de terminal y publica en GitHub vía API.
@@ -42,3 +42,14 @@ docs/               uso, permisos, arquitectura, captura
 ## Licencia
 
 **MIT © 2026 BoduareLabs** — texto completo en [`LICENSE`](LICENSE).
+
+
+
+
+
+
+
+
+
+
+<p align="center">BoduareLabs ©</p>
