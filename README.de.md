@@ -2,7 +2,7 @@
 
 # AgenteLocale
 
-![AgenteLocale bei der Arbeit im Terminal](docs/screenshot-cli.png)
+![AgenteLocale bei der Arbeit im Terminal](docs/screenshot-cli-de.png)
 
 Lokaler KI-Agent für macOS: Du schreibst ihm das Ziel in einfachen Worten und er führt aus —
 liest und bearbeitet Dateien, führt Terminalbefehle aus und veröffentlicht via API auf GitHub.
@@ -42,3 +42,14 @@ docs/               Nutzung, Berechtigungen, Architektur, Screenshot
 ## Lizenz
 
 **MIT © 2026 BoduareLabs** — vollständiger Text in [`LICENSE`](LICENSE).
+
+
+
+
+
+
+
+
+
+
+<p align="center">BoduareLabs ©</p>
