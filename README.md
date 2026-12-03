@@ -8,7 +8,7 @@ Local AI agent for macOS: you write it the goal in plain words and it executes â
 reads and edits files, runs terminal commands and publishes to GitHub via API.
 You decide the permissions: which repos it may touch, which commands it may run,
 and whether it must ask for confirmation before every push. Python 3.8 stdlib only,
-runs on **Catalina (10.15)** and later. Signed by BoduareLabs.
+runs on **Catalina (10.15)** and later. BoduareLabs Â©.
 
 Reasoning runs **local-first** (llama.cpp, Ollama or LM Studio
 on your Mac, see `docs/CERVELLO-LOCALE.md`) or via an external API
