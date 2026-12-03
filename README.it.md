@@ -8,7 +8,7 @@ Agente AI locale per macOS: gli scrivi l'obiettivo in italiano e lui esegue —
 legge e modifica file, lancia comandi di terminale e pubblica su GitHub via API.
 Tu decidi i permessi: quali repo può toccare, quali comandi può lanciare,
 e se deve chiedere conferma prima di ogni push. Solo stdlib Python 3.8,
-gira su **Catalina (10.15)** in poi. Firmato BoduareLabs.
+gira su **Catalina (10.15)** in poi. BoduareLabs ©.
 
 Il ragionamento gira **prima di tutto in locale** (llama.cpp, Ollama o LM Studio
 sul tuo Mac, vedi `docs/CERVELLO-LOCALE.md`) oppure via API esterna
