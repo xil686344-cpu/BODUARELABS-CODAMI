@@ -8,7 +8,7 @@ Lokaler KI-Agent für macOS: Du schreibst ihm das Ziel in einfachen Worten und e
 liest und bearbeitet Dateien, führt Terminalbefehle aus und veröffentlicht via API auf GitHub.
 Du bestimmst die Berechtigungen: welche Repos er anfassen darf, welche Befehle er starten darf
 und ob er vor jedem Push um Bestätigung fragen muss. Nur Python-3.8-Stdlib,
-läuft ab **Catalina (10.15)**. Signiert von BoduareLabs.
+läuft ab **Catalina (10.15)**. BoduareLabs ©.
 
 Das Schlussfolgern läuft **zuerst lokal** (llama.cpp, Ollama oder LM Studio
 auf deinem Mac, siehe `docs/CERVELLO-LOCALE.md`) oder über eine externe API
