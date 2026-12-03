@@ -41,6 +41,16 @@ config-esempio.json  modelo, repo_consentite, confirmaciones, límites
 docs/               uso, permisos, arquitectura, captura
 ```
 
+## Monterey en Mac Pro 2013 (Trashcan): TIPS y SOLUCIONES
+
+Pensado para este Mac: **Mac Pro 2013 (MacPro6,1, Trashcan) — Xeon de 6 núcleos, 64 GB de RAM, doble AMD FirePro D500 — con macOS Monterey (12.x)**, el último macOS oficial para esta máquina. Catalina sigue siendo compatible: abajo hay notas adicionales para Monterey.
+
+- **Python correcto**: instala Python 3.11/3.12 Intel de 64 bits desde python.org (NO el Python del sistema, NO compilaciones ARM). Prueba: `python3 -c "import tkinter; print('ok')"`.
+- **Inicio**: `python3 agente.py "leggi il README di owner/repo e dimmi cosa manca"` desde la Terminal. Si la ventana queda en blanco, relanza desde la Terminal para leer el error.
+- **IA local en CPU**: las D500 no aceleran modelos — todo corre en la CPU de 6 núcleos. Con 64 GB mantén navegador + modelo abiertos: usa modelos 7B (`ollama pull qwen2.5-coder:7b`); la primera respuesta es lenta, es normal.
+- **Permisos**: en el primer inicio permite Micrófono/Acceso total al disco en Ajustes del Sistema → Privacidad y Seguridad si se piden.
+- **WORKAROUND para `.command`**: los archivos de GitHub pierden el permiso de ejecución → `chmod +x *.command` antes del doble clic.
+
 ## Licencia
 
 **MIT © 2026 BoduareLabs** — texto completo en [`LICENSE`](LICENSE).
