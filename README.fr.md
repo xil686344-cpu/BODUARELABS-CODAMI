@@ -4,6 +4,8 @@
 
 ![AgenteLocale au travail dans le terminal](docs/screenshot-cli-fr.png)
 
+![demo](docs/demo.gif)
+
 Agent IA local pour macOS : vous lui écrivez l'objectif en mots simples et il exécute —
 lit et modifie des fichiers, lance des commandes de terminal et publie sur GitHub via API.
 Vous décidez des permissions : quels repos il peut toucher, quelles commandes il peut lancer,
