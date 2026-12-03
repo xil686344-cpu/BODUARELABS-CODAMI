@@ -8,7 +8,7 @@ Agent IA local pour macOS : vous lui écrivez l'objectif en mots simples et il e
 lit et modifie des fichiers, lance des commandes de terminal et publie sur GitHub via API.
 Vous décidez des permissions : quels repos il peut toucher, quelles commandes il peut lancer,
 et s'il doit demander confirmation avant chaque push. Stdlib Python 3.8 uniquement,
-fonctionne sur **Catalina (10.15)** et versions suivantes. Signé par BoduareLabs.
+fonctionne sur **Catalina (10.15)** et versions suivantes. BoduareLabs ©.
 
 Le raisonnement tourne **d'abord en local** (llama.cpp, Ollama ou LM Studio
 sur votre Mac, voir `docs/CERVELLO-LOCALE.md`) ou via une API externe
