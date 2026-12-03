@@ -4,6 +4,8 @@
 
 ![AgenteLocale bei der Arbeit im Terminal](docs/screenshot-cli-de.png)
 
+![demo](docs/demo.gif)
+
 Lokaler KI-Agent für macOS: Du schreibst ihm das Ziel in einfachen Worten und er führt aus —
 liest und bearbeitet Dateien, führt Terminalbefehle aus und veröffentlicht via API auf GitHub.
 Du bestimmst die Berechtigungen: welche Repos er anfassen darf, welche Befehle er starten darf
